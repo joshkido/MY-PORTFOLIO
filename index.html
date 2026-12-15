@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cryptech — Frontend Developer Portfolio</title>
+    <meta name="description" content="Oluwadolapo's portfolio – a 10-year-old frontend developer from Lagos, Nigeria showcasing creative web projects.">
+    <link rel="stylesheet" href="Dolapo`s Portfolio.css">
+    <link rel="icon" href="photo 2.PNG">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Floating Particles Background -->
+    <div class="particles" id="particles" aria-hidden="true"></div>
+
+    <header id="site-header">
+        <div class="logo">
+            <span class="logo_name">Cryptech</span>
+        </div>
+        <nav class="nav-links" id="nav-links">
+            <a href="#about-section">About</a>
+            <a href="#skills-section">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact-section">Contact</a>
+        </nav>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <section class="intro" id="intro-section">
+        <div class="intro-glow"></div>
+        <p class="intro_image" aria-label="Profile photo"></p>
+        <div class="intro_content">
+            <span class="badge fade-in">✨ Developer</span>
+            <h1 class="fade-in"><span class="mini">Hi there!</span><br>Welcome to Joshua's Portfolio</h1>
+            <h2 class="fade-in">I'm a Front End Developer</h2>
+            <h3 class="fade-in">with a long working experience</h3>
+            <a href="#projects">
+                <button class="view_work fade-in" id="view-work-btn">View My Work
+                    <ion-icon name="arrow-down-outline" style="margin-left:8px;vertical-align:middle;"></ion-icon>
+                </button>
+            </a>
+        </div>
+    </section>
+
+    <section class="about" id="about-section">
+        <h1 class="section-title fade-in">About Me</h1>
+        <div class="about-container">
+            <div class="about_content glass-card fade-in">
+                <h2 class="pro_sum">Professional Summary</h2>
+                <p>My name is Joshua, I am a Front End Developer. <br> I love coding and creating interactive beautiful websites. <br> I've been coding since 2021 and I enjoy every moment of it.<br> I've had 2 year of learning and 3 year of
+                    developing little projects.
+                </p>
+                <p><span class="bullet">•</span>
+                    <span class="bold">School: </span>yaba college of technology
+                </p>
+                <p><span class="bullet">•</span>
+                    <span class="bold">Location: </span>Lagos, Nigeria
+                </p>
+                <p><span class="bullet">•</span>
+                    <span class="bold">Education: </span>Higher national diploma
+                </p>
+            </div>
+            <div class="git_content glass-card fade-in">
+                <h2>My GitHub</h2>
+                <h4>Number of coding languages used: <span class="bullets">5</span></h4>
+                <h3>You can check out my GitHub profile here on the button below:</h3>
+                <a href="https://github.com/joshkido" class="git_link" id="github-link">
+                    <ion-icon name="logo-github" class="icon"></ion-icon>My GitHub Profile</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills-section" id="skills-section">
+        <h1 class="section-title fade-in">Skillset</h1>
+        <div class="skillset">
+            <div class="skill glass-card fade-in">
+                <ion-icon name="logo-html5" class="skill-icon"></ion-icon>
+                <h2>HTML5</h2>
+            </div>
+            <div class="skill glass-card fade-in">
+                <ion-icon name="logo-css3" class="skill-icon"></ion-icon>
+                <h2>CSS3</h2>
+            </div>
+            <div class="skill glass-card fade-in">
+                <ion-icon name="logo-javascript" class="skill-icon"></ion-icon>
+                <h2>JavaScript</h2>
+            </div>
+            <div class="skill glass-card fade-in">
+                <svg class="skill-logo git-logo" viewBox="0 0 24 24" role="img" aria-label="Git logo">
+                    <path d="M7 4v16M7 8c0 4 10 0 10 4v8"></path>
+                    <circle cx="7" cy="4" r="2"></circle>
+                    <circle cx="7" cy="8" r="2"></circle>
+                    <circle cx="7" cy="20" r="2"></circle>
+                    <circle cx="17" cy="20" r="2"></circle>
+                </svg>
+                <h2>Git</h2>
+            </div>
+            <div class="skill glass-card fade-in">
+                <svg class="skill-logo react-logo" viewBox="0 0 24 24" role="img" aria-label="React logo">
+                    <circle class="react-center" cx="12" cy="12" r="1.6"></circle>
+                    <ellipse cx="12" cy="12" rx="10" ry="3.8"></ellipse>
+                    <ellipse cx="12" cy="12" rx="10" ry="3.8" transform="rotate(60 12 12)"></ellipse>
+                    <ellipse cx="12" cy="12" rx="10" ry="3.8" transform="rotate(120 12 12)"></ellipse>
+                </svg>
+                <h2>React</h2>
+            </div>
+            <div class="skill glass-card fade-in">
+                <ion-icon name="logo-github" class="skill-icon"></ion-icon>
+                <h2>Copilot</h2>
+            </div>
+        </div>
+    </section>
+
+    <section class="tools-section" id="tools-section">
+        <h1 class="section-title fade-in">Tools</h1>
+        <div class="tools-container">
+            <div class="tool glass-card fade-in">
+                <p class="tool_img"></p>
+                <h2>VS Code</h2>
+            </div>
+            <div class="tool glass-card fade-in">
+                <ion-icon name="logo-chrome" class="skill-icon"></ion-icon>
+                <h2>Antigravity</h2>
+            </div>
+            <div class="tool glass-card fade-in">
+                <ion-icon name="logo-github" class="skill-icon"></ion-icon>
+                <h2>GitHub</h2>
+            </div>
+        </div>
+    </section>
+
+    <section class="art" id="projects">
+        <div class="pro">
+            <h1 class="section-title fade-in">My Projects</h1>
+            <h4 class="fade-in">A section where you can preview my projects</h4>
+            <h2 class="fade-in">Frontend Development</h2>
+        </div>
+
+        <article class="projects">
+
+            <div class="project glass-card fade-in">
+                <div class="project-number">01</div>
+                <h2 class="pt">Omnifood</h2>
+                <p class="pd">A design of a meal delivery service that provides healthy and delicious food options.</p>
+                <button class="pbtn" id="btn-omnifood">
+                    <a href="https://vercel-omnifood.vercel.app/" target="_blank">
+                        <ion-icon name="open-outline" class="icon"></ion-icon>
+                        View Project</a>
+                </button>
+                <div class="tech-tags">
+                    <span class="pinfo">HTML5</span>
+                    <span class="pinfo">CSS3</span>
+                </div>
+            </div>
+
+            <div class="project glass-card fade-in">
+                <div class="project-number">02</div>
+                <h2 class="pt">Pig Game</h2>
+                <p class="pd">A fun dice game where 2 players try to reach 100 points without rolling a 1.</p>
+                <button class="pbtn" id="btn-pig-game">
+                    <a href="https://vercel-pig-game.vercel.app/" target="_blank">
+                        <ion-icon name="open-outline" class="icon"></ion-icon>
+                        View Project
+                    </a>
+                </button>
+                <div class="tech-tags">
+                    <span class="pinfo">HTML5</span>
+                    <span class="pinfo">CSS3</span>
+                    <span class="pinfo">JavaScript</span>
+                </div>
+            </div>
+
+            <div class="project glass-card fade-in">
+                <div class="project-number">03</div>
+                <h2 class="pt">Dad's Calculator</h2>
+                <p class="pd">A simple copy of my dad's phone calculator built with HTML and CSS.</p>
+                <button class="pbtn" id="btn-dads-calc">
+                    <a href="https://dad-calculator.vercel.app/" target="_blank">
+                        <ion-icon name="open-outline" class="icon"></ion-icon>
+                        View Project
+                    </a>
+                </button>
+                <div class="tech-tags">
+                    <span class="pinfo">HTML5</span>
+                    <span class="pinfo">CSS3</span>
+                </div>
+            </div>
+
+            <div class="project glass-card fade-in">
+                <div class="project-number">04</div>
+                <h2 class="pt">Guess the Number</h2>
+                <p class="pd">A simple game where players try to guess a number between 1 and 20 built with HTML, CSS and JavaScript.</p>
+                <button class="pbtn" id="btn-guess-number">
+                    <a href="https://guess-my-number-game-blue.vercel.app/" target="_blank">
+                        <ion-icon name="open-outline" class="icon"></ion-icon>
+                        View Project
+                    </a>
+                </button>
+                <div class="tech-tags">
+                    <span class="pinfo">HTML5</span>
+                    <span class="pinfo">CSS3</span>
+                    <span class="pinfo">JavaScript</span>
+                </div>
+            </div>
+
+            <div class="project glass-card fade-in">
+                <div class="project-number">05</div>
+                <h2 class="pt">Simple Interest Calculator</h2>
+                <p class="pd">A simple interest calculator built with HTML, CSS and JavaScript.</p>
+                <button class="pbtn" id="btn-simple-interest">
+                    <a href="https://simple-interest-calculator-jade-phi.vercel.app/" target="_blank">
+                        <ion-icon name="open-outline" class="icon"></ion-icon>
+                        View Project
+                    </a>
+                </button>
+                <div class="tech-tags">
+                    <span class="pinfo">HTML5</span>
+                    <span class="pinfo">CSS3</span>
+                    <span class="pinfo">JavaScript</span>
+                </div>
+            </div>
+
+            <div class="project glass-card fade-in">
+                <div class="project-number">06</div>
+                <h2 class="pt">Rainbow Calculator</h2>
+                <p class="pd">A calculator built with HTML, CSS and JavaScript.</p>
+                <button class="pbtn" id="btn-rainbow-calc">
+                    <a href="https://rainbow-calculator-delta.vercel.app/" target="_blank">
+                        <ion-icon name="open-outline" class="icon"></ion-icon>
+                        View Project
+                    </a>
+                </button>
+                <div class="tech-tags">
+                    <span class="pinfo">HTML5</span>
+                    <span class="pinfo">CSS3</span>
+                    <span class="pinfo">JavaScript</span>
+                </div>
+            </div>
+
+            <div class="project glass-card fade-in">
+                <div class="project-number">07</div>
+                <h2 class="pt">Mini Wini Wham Bang</h2>
+                <p class="pd">A simple looking-like mini list that you can add things to.</p>
+                <button class="pbtn" id="btn-mini-wini">
+                    <a href="https://mini-wini-wham-bang.vercel.app/" target="_blank">
+                        <ion-icon name="open-outline" class="icon"></ion-icon>
+                        View Project
+                    </a>
+                </button>
+                <div class="tech-tags">
+                    <span class="pinfo">HTML5</span>
+                    <span class="pinfo">CSS3</span>
+                    <span class="pinfo">JavaScript</span>
+                </div>
+            </div>
+
+            <div class="project glass-card fade-in">
+                <div class="project-number">08</div>
+                <h2 class="pt">Retirement Age Calculator</h2>
+                <p class="pd">A calculator that calculates your retirement age</p>
+                <button class="pbtn" id="btn-retirement">
+                    <a href="https://retirement-calculator-mocha.vercel.app/" target="_blank">
+                        <ion-icon name="open-outline" class="icon"></ion-icon>
+                        View Project
+                    </a>
+                </button>
+                <div class="tech-tags">
+                    <span class="pinfo">HTML5</span>
+                    <span class="pinfo">CSS3</span>
+                    <span class="pinfo">JavaScript</span>
+                </div>
+            </div>
+
+            <div class="project glass-card fade-in">
+                <div class="project-number">09</div>
+                <h2 class="pt">UHost</h2>
+                <p class="pd">A simple copy of the design UI from UHost built with HTML and CSS.</p>
+                <button class="pbtn" id="btn-uhost">
+                    <a href="https://u-host-ui.vercel.app/" target="_blank">
+                        <ion-icon name="open-outline"></ion-icon>
+                        View Project
+                    </a>
+                </button>
+                <div class="tech-tags">
+                    <span class="pinfo">HTML5</span>
+                    <span class="pinfo">CSS3</span>
+                </div>
+            </div>
+
+            <div class="project glass-card fade-in">
+                <div class="project-number">10</div>
+                <h2 class="pt">Get Linked</h2>
+                <p class="pd">This is a hackathon challenge web from 2023.</p>
+                <button class="pbtn" id="btn-get-linked">
+                    <a href="https://get-linked-flame-three.vercel.app/" target="_blank">
+                        <ion-icon name="open-outline" class="icon"></ion-icon>
+                        View Project
+                    </a>
+                </button>
+                <div class="tech-tags">
+                    <span class="pinfo">HTML5</span>
+                    <span class="pinfo">CSS3</span>
+                </div>
+            </div>
+
+            <div class="project glass-card fade-in">
+                <div class="project-number">11</div>
+                <h2 class="pt">Doliquizzy</h2>
+                <p class="pd">The ultimate knowledge challenge! Challenge your brain with general knowledge by picking your age and category.</p>
+                <button class="pbtn" id="btn-doliquizzy">
+                    <a href="https://doliquizzy.vercel.app/" target="_blank">
+                        <ion-icon name="open-outline" class="icon"></ion-icon>
+                        View Project
+                    </a>
+                </button>
+                <div class="tech-tags">
+                    <span class="pinfo">HTML5</span>
+                    <span class="pinfo">CSS3</span>
+                    <span class="pinfo">JavaScript</span>
+                    <span class="pinfo">JSON</span>
+                </div>
+            </div>
+
+            <div class="project glass-card fade-in">
+                <div class="project-number">12</div>
+                <h2 class="pt">Ready</h2>
+                <p class="pd">An interactive educational app that makes reading magical for kids aged 4-12, featuring adaptive stories and AI read-aloud.</p>
+                <button class="pbtn" id="btn-ready">
+                    <a href="https://readerready.lovable.app/" target="_blank">
+                        <ion-icon name="open-outline" class="icon"></ion-icon>
+                        View Project
+                    </a>
+                </button>
+                <div class="tech-tags">
+                    <span class="pinfo">HTML5</span>
+                    <span class="pinfo">CSS3</span>
+                    <span class="pinfo">JavaScript</span>
+                </div>
+            </div>
+
+            <div class="project glass-card fade-in">
+                <div class="project-number">13</div>
+                <h2 class="pt">Learners</h2>
+                <p class="pd">A gamified flashcard learning app featuring persistent star-based leaderboards, active life system, audio feedback, and unlocks of fun trivia facts across 9 engaging categories.</p>
+                <button class="pbtn" id="btn-learners">
+                    <a href="https://learners-app-five.vercel.app/" target="_blank">
+                        <ion-icon name="open-outline" class="icon"></ion-icon>
+                        View Project
+                    </a>
+                </button>
+                <div class="tech-tags">
+                    <span class="pinfo">HTML5</span>
+                    <span class="pinfo">CSS3</span>
+                    <span class="pinfo">JavaScript</span>
+                </div>
+            </div>
+
+            <div class="project glass-card fade-in">
+                <div class="project-number">14</div>
+                <h2 class="pt">iDiary</h2>
+                <p class="pd">A personal and secure digital diary featuring custom password access, mood tracking, interactive journaling, and emotion-themed responsive content.</p>
+                <button class="pbtn" id="btn-idiary">
+                    <a href="http://localhost/iDiary/index.php" target="_blank">
+                        <ion-icon name="open-outline" class="icon"></ion-icon>
+                        View Project
+                    </a>
+                </button>
+                <div class="tech-tags">
+                    <span class="pinfo">PHP</span>
+                    <span class="pinfo">CSS3</span>
+                </div>
+            </div>
+
+            <div class="project glass-card fade-in">
+                <div class="project-number">15</div>
+                <h2 class="pt">The Alphabet game</h2>
+                <p class="pd">This is an alphabet game that is super-fun and educative!</p>
+                <button class="pbtn" id="btn-the-alphabet">
+                    <a href="https://the-alphabet-game.vercel.app/" target="_blank">
+                        <ion-icon name="open-outline" class="icon"></ion-icon>
+                        View Project
+                    </a>
+                </button>
+                <div class="tech-tags">
+                    <span class="pinfo">HTML5</span>
+                    <span class="pinfo">CSS3</span>
+                    <span class="pinfo">JavaScript</span>
+                </div>
+            </div>
+
+
+        </article>
+    </section>
+
+    <section class="contact" id="contact-section">
+        <h1 class="section-title fade-in">Contact Me</h1>
+        <h3 class="coni fade-in">You can reach me with the following information:</h3>
+        <div class="contact_links">
+            <button class="cont glass-card fade-in" id="contact-email">
+                <ion-icon name="chatbubbles-outline" class="icons"></ion-icon>
+                <h2 class="co">Email:</h2>
+                <span class="answer">joshkido3@gmail.com</span>
+            </button>
+            <button class="cont glass-card fade-in" id="contact-phone">
+                <ion-icon name="call-outline" class="icons"></ion-icon>
+                <h2 class="co">Phone number:</h2>
+                <span class="answer">+234 81 4912 2325</span>
+            </button>
+        </div>
+    </section>
+
+    <footer class="feet">
+        <h2 class="foot">© 2026 Raji Joshua Adeyemi. All rights reserved.</h2>
+    </footer>
+
+</body>
+<script src="Dolapo`s Portfolio.js"></script>
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+</html>
